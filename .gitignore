@@ -1,0 +1,22 @@
+node_modules
+dist
+.env*
+
+# Node
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+
+# System
+.DS_Store
+Thumbs.db
